@@ -1,0 +1,34 @@
+
+{
+  "name": "Dunelm Customer Analytics",
+  "dataColors": [
+    "#005747",
+    "#267C60",
+    "#C0DF78",
+    "#91B8A5",
+    "#173F35",
+    "#DCE4DE",
+    "#D99B57",
+    "#C96B60"
+  ],
+  "background": "#F2F2EF",
+  "foreground": "#173F35",
+  "tableAccent": "#267C60",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#173F35"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#36564C"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#005747"
+    }
+  }
+}
