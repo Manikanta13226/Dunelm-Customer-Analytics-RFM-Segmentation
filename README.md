@@ -260,9 +260,7 @@ The dashboard consists of three interactive report pages designed using a consis
 
 ### Page 1 — Home
 
-<p align="center">
-  <img src="images/Home.png" width="100%">
-</p>
+
 
 The home page provides:
 
@@ -274,9 +272,6 @@ The home page provides:
 
 ### Page 2 — Business Overview
 
-<p align="center">
-  <img src="images/Business_Overview.png" width="100%">
-</p>
 
 The Business Overview page provides management with a consolidated view of customer and revenue performance.
 
@@ -294,9 +289,6 @@ Key features:
 
 ### Page 3 — RFM Analysis
 
-<p align="center">
-  <img src="images/RFM_Analysis.png" width="100%">
-</p>
 
 The RFM Analysis page provides detailed insights into customer purchasing behaviour.
 
