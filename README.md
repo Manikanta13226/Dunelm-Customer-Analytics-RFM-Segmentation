@@ -73,9 +73,9 @@ The project was developed around the following business questions:
 5. How does customer value differ across countries?
 6. What actions should the business take for each customer segment?
 
-[View Business Requirements Document](documents/Dunelm_BRD_Manikanta.docx)
+[View Business Requirements Document](Dunelm_BRD_Manikanta.docx)
 
-[View Client Explanation Document](documents/Dunelm_Client_Explanation.docx)
+
 
 ---
 
